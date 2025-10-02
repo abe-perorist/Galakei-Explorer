@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ガラケー風のスタイリング */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap');
+
+body {
+  font-family: 'Noto Serif JP', serif;
+  background-color: #f0f0f0;
+  color: #000000;
+  line-height: 1.6;
+}
+
+/* ガラケー風のボタンスタイル */
+.galakei-button {
+  @apply bg-white border-2 border-gray-600 p-3 text-center font-serif text-sm;
+  @apply hover:bg-blue-600 hover:text-white hover:border-blue-600;
+  @apply transition-all duration-200;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.galakei-button:active {
+  @apply bg-blue-700;
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ガラケー風のボックススタイル */
+.galakei-box {
+  @apply bg-white border-2 border-gray-600 p-4;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ガラケー風のリンクスタイル */
+.galakei-link {
+  @apply text-blue-600 underline;
+  @apply hover:text-red-600;
+  @apply transition-colors duration-200;
+}
+
+/* ガラケー風のテキストスタイル */
+.galakei-text {
+  @apply text-black font-serif;
+}
+
+/* ガラケー風のヘッダースタイル */
+.galakei-header {
+  @apply bg-gray-100 border-b-2 border-gray-600 p-4 text-center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ガラケー風のモーダルスタイル */
+.galakei-modal {
+  @apply bg-white border-4 border-gray-600 p-6;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* ガラケー風のプログレスバー */
+.galakei-progress {
+  @apply bg-gray-300 border border-gray-600;
+  height: 8px;
+}
+
+.galakei-progress-bar {
+  @apply bg-blue-600;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+/* ガラケー風のアニメーション */
+@keyframes galakei-blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0.3; }
+}
+
+.galakei-blink {
+  animation: galakei-blink 1s infinite;
+}
+
+/* ガラケー風の点線ボーダー */
+.galakei-dotted-border {
+  border: 2px dotted #666666;
+}
+
+/* ガラケー風のグリッド */
+.galakei-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+@media (min-width: 640px) {
+  .galakei-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ガラケー風のスクロールバー */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #666666;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
